@@ -1,5 +1,7 @@
 # Oplus Dolby (stock)
 
+[![Sponsor](https://img.shields.io/badge/Sponsor-GitHub%20Sponsors-EA4AAA?logo=github&logoColor=white)](https://github.com/sponsors/davnozdu)
+
 Тонкий модуль для KernelSU/Magisk: держит на месте **штатный** эффект Dolby/HoloAudio,
 который телефон уже несёт в прошивке. Своего DSP в модуле нет, настроек нет, батарею он
 не ест — он ничего не обрабатывает, а только проверяет и при необходимости возвращает
@@ -122,3 +124,13 @@ adb shell su 0 dumpsys media.audio_flinger | grep -A2 "OplusAudioX"
 
 GitHub Actions: каждый push проверяет синтаксис скриптов и собирает `OplusDolby.zip`
 артефактом; тег `v*` публикует релиз.
+
+## Поддержать проект
+
+Проект делается один, в свободное время и бесплатно. Если он сэкономил вам время —
+можно отблагодарить:
+
+- **GitHub Sponsors**: https://github.com/sponsors/davnozdu — разово или ежемесячно
+- **PayPal**: https://paypal.me/davnozdu
+
+[![Sponsor](https://img.shields.io/badge/Sponsor-GitHub%20Sponsors-EA4AAA?logo=github&logoColor=white)](https://github.com/sponsors/davnozdu)
